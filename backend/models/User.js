@@ -6,7 +6,7 @@ const userSchema = new mongoose.Schema({
   password: { type: String, required: true },
   role: { type: String, enum: ['donor', 'ngo'], required: true },
   name: { type: String, required: true },
-  location: { type: { lat: Number, lng: Number }, required: true },
+  location: { type: String, required: true }, // Changed to String
   phone: { type: String },
   needs: { type: [String] }, // For NGOs, e.g., ['rice', 'vegetables']
   badges: { type: [String], default: [] }, // e.g., ['Bronze Donor']
